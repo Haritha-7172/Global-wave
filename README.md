@@ -1,4 +1,4 @@
-# World-Radio
+# Global-wave
 
 ![radio-3](https://github.com/chucksn/World-Radio/assets/104119055/dfe6756c-44ef-46ce-94db-f96fa374ff2c)
 ![Screenshot 2023-06-05 075820](https://github.com/chucksn/World-Radio/assets/104119055/8374ad86-6bc9-4fe6-a7d3-0ff249c42765)
